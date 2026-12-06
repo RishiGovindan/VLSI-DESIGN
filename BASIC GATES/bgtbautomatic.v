@@ -44,3 +44,4 @@ module bgtbautomatic();
         $finish;
     end
 endmodule
+// We should automatically check for error not manually verify for errors Iin simulation.............
