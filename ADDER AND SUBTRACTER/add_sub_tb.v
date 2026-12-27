@@ -25,7 +25,7 @@ module add_sub_tb #(parameter n = 8)();
         begin
             {a, b, sig} = i; #10;
             // Method 1 of checking prone to error when the design and test bench both fails
-            expected = a + (b ^ sig) + sig;
+            expected = a + (b ^ {n{sig}}) + sig;
             if({cout, result} !== expected)
                 begin
                     $display("METHOD 1: The output is not matching \na = %0d b = %0d sig = %0d got = %0d expected = %0d..........\n", a, b, sig, {cout, result}, expected);           // THIS AY CHECKING IS not secure if both design and tb have the same wrong logic;

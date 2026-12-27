@@ -12,6 +12,6 @@ module add_sub #(parameter N = 4)
     output COUT
 );
     //XOR GATE = NOT GATE WHEN one of its input is 1 and like aa buffer when one of its zero.
-    wire [N-1:0] B_IN = B ^ SIG;
+    wire [N-1:0] B_IN = B ^ {N{SIG}};
     n_bit_adder #(.N(N))add_sub_adder(.A(A), .B(B_IN), .CIN(SIG), .S(RESULT), .COUT(COUT));
 endmodule
