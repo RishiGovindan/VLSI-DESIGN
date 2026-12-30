@@ -1,3 +1,4 @@
+`timescale 1ns/1ns
 module full_adder(
     input FA, FB, FCIN,
     output FSUM, FCOUT  
