@@ -1,4 +1,4 @@
-module n_bit_parameterized_21mux1 #(parameter N = 4)
+module mux1 #(parameter N = 4)
 (
     input [N-1:0] D0, D1,
     input SEL,
